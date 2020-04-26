@@ -1,0 +1,5 @@
+Situacion:
+Este repositorio es un proyecto para la materia Adaptacion al Ambiente de Trabajo (ATT) de 6to año informatica del Instituto Politecnico Superior (IPS) de la Universidad Nacional de Rosario (UNR) 2020.
+
+El tema es aprender el uso de herramientas como Git, Github, y Python utilizando como foco el carton de bingo.
+
